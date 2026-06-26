@@ -12,7 +12,8 @@ movie-analysis-project/
 ├── rawmoviedb.csv          # Raw dataset downloaded from Kaggle
 ├── cleaned_moviedb.xlsx    # Cleaned and transformed dataset (output of app.py)
 ├── app.py                  # Python data cleaning script
-└── NetflixDashboard.pbix   # Power BI dashboard file
+├──NetflixDashboard.pbix    # Power BI dashboard file
+└── Dashboard.png   
 ```
 
 ---
@@ -177,15 +178,17 @@ The cleaned dataset was loaded into **Microsoft Power BI** to build an interacti
 3. If prompted to refresh the data source, point it to the local path of `cleaned_moviedb.xlsx`.
 
 ### Dashboard visuals
+![Result](Dashboard.png)
 
 The Power BI report was designed around the following visuals:
 
-- **Popularity Leaderboard** - Bar chart of top movies by TMDB popularity score.
-- **Genre Distribution** - Bar/pie chart showing how many movies belong to each genre.
-- **Average Rating by Genre** - Clustered bar chart comparing `vote_average` across genres.
-- **Movies Released by Year** - Line/bar chart showing the count of movies per release year.
-- **Vote Count vs. Rating Scatter** - Scatter plot to explore the relationship between audience engagement and quality ratings.
-- **Slicers / Filters** - Interactive filters for `genre`, `release_date` year, and `vote_average` range.
+- **Genre Slicer** - Interactive tile-style filter listing all 19 genres (Action, Horror, Drama, etc.) plus a "Select all" option, allowing viewers to filter every visual on the page by genre.
+- **Release Date Slicer** - A date range slider, letting users narrow down the data to a specific time period.
+- **KPI Cards** - Four summary metrics displayed at the top: Total Movies (9.512K), Avg Rating (6.48), Avg Popularity (42.0), and Total Genre (19).
+- **Movies by Genre** - Horizontal bar chart showing Drama leads with 3.7K movies, followed by Comedy (3.0K), Action (2.6K), and Thriller (2.4K).
+- **Genre Share %** - Donut chart breaking down the percentage share of each genre.
+- **Top 10 Highest Rated Movies by Vote Count** - Horizontal bar chart ranking the top 10 movies by average rating filtered by vote count.
+- **Popularity Trend Over Time** - Line chart tracking average popularity score from 1902 to 2024.
 
 ---
 
