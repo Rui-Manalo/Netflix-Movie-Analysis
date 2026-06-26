@@ -218,7 +218,7 @@ The following insights were gathered from the full analysis pipeline.
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
