@@ -1,4 +1,4 @@
-#  Netflix Movie Analysis Project
+#  Netflix Movie and TV Shows Analysis Project
 
 A full end-to-end data analytics project covering data acquisition, exploratory analysis in Excel, data cleaning in Python, and interactive visualization in Power BI - using a real-world movie dataset sourced from Kaggle.
 
